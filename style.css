@@ -1,0 +1,898 @@
+/* =================================================
+   CONFIGURACIÓN GENERAL
+================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #333;
+    background: #fffdf9;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+
+/* =================================================
+   HEADER
+================================================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+
+    z-index: 1000;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1150px;
+
+    height: 75px;
+
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #5d452c;
+
+    font-size: 23px;
+
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+
+    list-style: none;
+
+    gap: 30px;
+}
+
+.nav-menu a {
+    color: #333;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #a77b45;
+}
+
+.menu-btn {
+    display: none;
+
+    background: transparent;
+
+    border: none;
+
+    font-size: 30px;
+
+    cursor: pointer;
+}
+
+
+/* =================================================
+   HERO
+================================================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    color: white;
+
+    padding: 120px 20px 80px;
+
+    background:
+        linear-gradient(
+            rgba(40, 29, 20, 0.62),
+            rgba(40, 29, 20, 0.62)
+        ),
+        url("img/iglesia.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-small {
+    letter-spacing: 4px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 80px);
+
+    line-height: 1.05;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #e7c48d;
+}
+
+.hero-text {
+    font-size: 20px;
+
+    max-width: 650px;
+
+    margin: auto auto 35px;
+}
+
+.hero-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =================================================
+   BOTONES
+================================================= */
+
+.btn {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    background: #a77b45;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #805c32;
+
+    transform: translateY(-3px);
+}
+
+.btn-light {
+    background: white;
+
+    color: #60472c;
+}
+
+.btn-light:hover {
+    background: #eee;
+
+    color: #60472c;
+}
+
+
+/* =================================================
+   TÍTULOS
+================================================= */
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 60px;
+}
+
+.section-title p {
+    color: #a77b45;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: clamp(32px, 5vw, 45px);
+
+    color: #493725;
+
+    margin: 8px 0 18px;
+}
+
+.section-title span {
+    display: block;
+
+    width: 65px;
+
+    height: 3px;
+
+    margin: auto;
+
+    background: #a77b45;
+}
+
+
+/* =================================================
+   NOSOTROS
+================================================= */
+
+.nosotros {
+    background: #fffdf9;
+}
+
+.about {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+.about-image img {
+    height: 480px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.about-content h3 {
+    font-size: 32px;
+
+    color: #493725;
+
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    margin-bottom: 18px;
+
+    color: #666;
+
+    font-size: 17px;
+}
+
+.verse-box {
+    padding: 25px;
+
+    margin-top: 30px;
+
+    background: #f2eadf;
+
+    border-left: 5px solid #a77b45;
+
+    border-radius: 5px;
+}
+
+.verse-box p {
+    font-style: italic;
+
+    color: #4b3a28;
+}
+
+.verse-box strong {
+    color: #a77b45;
+}
+
+
+/* =================================================
+   HORARIOS
+================================================= */
+
+.horarios {
+    background: #f2eadf;
+}
+
+.services {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+
+    text-align: center;
+
+    padding: 40px 25px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.service-icon {
+    font-size: 45px;
+
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #493725;
+
+    font-size: 22px;
+
+    margin-bottom: 10px;
+}
+
+.service-card .day {
+    color: #a77b45;
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.service-card strong {
+    font-size: 22px;
+
+    color: #333;
+}
+
+.service-card > p:last-child {
+    color: #777;
+
+    margin-top: 12px;
+}
+
+
+/* =================================================
+   CUENTA REGRESIVA
+================================================= */
+
+.countdown-section {
+    padding: 90px 20px;
+
+    text-align: center;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(48, 35, 24, 0.93),
+            rgba(48, 35, 24, 0.93)
+        );
+}
+
+.countdown-title {
+    color: #d8b57e;
+
+    letter-spacing: 3px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.countdown-section h2 {
+    font-size: 38px;
+
+    margin: 10px 0 40px;
+}
+
+.countdown {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.time-box {
+    min-width: 110px;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    background: rgba(255,255,255,0.1);
+}
+
+.time-box span {
+    display: block;
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    color: #e3bf85;
+}
+
+.time-box small {
+    color: white;
+
+    font-size: 14px;
+}
+
+
+/* =================================================
+   GALERÍA
+================================================= */
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+.gallery-item {
+    height: 250px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+}
+
+.gallery-item img {
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+
+/* =================================================
+   UBICACIÓN
+================================================= */
+
+.ubicacion {
+    background: #f2eadf;
+}
+
+.location {
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 40px;
+
+    align-items: stretch;
+}
+
+.location-info {
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.location-info h3 {
+    color: #493725;
+
+    margin-bottom: 8px;
+}
+
+.location-info p {
+    color: #666;
+}
+
+.location-info .btn {
+    margin-top: 15px;
+}
+
+.map {
+    min-height: 350px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.map iframe {
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 350px;
+
+    border: 0;
+}
+
+
+/* =================================================
+   INVITACIÓN
+================================================= */
+
+.invitation {
+    padding: 110px 20px;
+
+    text-align: center;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(91, 66, 40, 0.95),
+            rgba(91, 66, 40, 0.95)
+        );
+}
+
+.invitation-content {
+    max-width: 750px;
+
+    margin: auto;
+}
+
+.invitation-content > p:first-child {
+    color: #e6c48d;
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+
+    font-weight: bold;
+}
+
+.invitation h2 {
+    font-size: 45px;
+
+    margin: 10px 0 20px;
+}
+
+.invitation-content > p:not(:first-child) {
+    font-size: 18px;
+
+    margin-bottom: 30px;
+}
+
+.whatsapp-btn {
+    background: #25d366;
+}
+
+.whatsapp-btn:hover {
+    background: #1eae54;
+}
+
+
+/* =================================================
+   FOOTER
+================================================= */
+
+footer {
+    padding: 50px 20px;
+
+    text-align: center;
+
+    background: #241d17;
+
+    color: white;
+}
+
+.footer-logo {
+    font-size: 23px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #ddd;
+}
+
+.social {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 25px 0;
+}
+
+.social a {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 42px;
+
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #a77b45;
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.social a:hover {
+    transform: translateY(-4px);
+
+    background: #c2985e;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+
+/* =================================================
+   MODAL DE IMAGEN
+================================================= */
+
+.image-modal {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.9);
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px;
+
+    z-index: 3000;
+}
+
+.image-modal.active {
+    display: flex;
+}
+
+.image-modal img {
+    max-width: 900px;
+
+    max-height: 85vh;
+
+    width: auto;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+}
+
+.close-modal {
+    position: absolute;
+
+    top: 20px;
+    right: 30px;
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 45px;
+
+    cursor: pointer;
+}
+
+
+/* =================================================
+   RESPONSIVE - TABLETS
+================================================= */
+
+@media (max-width: 850px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-menu {
+        position: absolute;
+
+        top: 75px;
+        left: 0;
+
+        width: 100%;
+
+        display: none;
+
+        flex-direction: column;
+
+        gap: 0;
+
+        background: white;
+
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .nav-menu a {
+        display: block;
+
+        padding: 16px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .location {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =================================================
+   RESPONSIVE - CELULARES
+================================================= */
+
+@media (max-width: 550px) {
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .hero {
+        background-attachment: scroll;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-text {
+        font-size: 17px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 220px;
+    }
+
+    .about-image img {
+        height: 320px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+
+    .countdown-section h2 {
+        font-size: 29px;
+    }
+
+    .time-box {
+        min-width: 80px;
+    }
+
+    .time-box span {
+        font-size: 28px;
+    }
+
+    .location-info {
+        padding: 25px;
+    }
+
+    .invitation h2 {
+        font-size: 35px;
+    }
+
+}
